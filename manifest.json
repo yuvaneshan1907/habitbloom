@@ -1,0 +1,18 @@
+{
+  "name": "HabitBloom",
+  "short_name": "HabitBloom",
+  "description": "Your personal habit challenge companion",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f0e8",
+  "theme_color": "#c4a882",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
